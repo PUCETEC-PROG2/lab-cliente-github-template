@@ -70,3 +70,8 @@ Este proyecto es una serie de laboratorios para estudiantes donde se implementar
 - Retrofit (Laboratorios 2, 3 y 4)
 - API REST de GitHub (Laboratorios 2, 3 y 4)
 - Navigation Compose (opcional)
+
+
+# Datos del docente
+Pablo Pérez Martínez
+[✉️](mailto:paperez@puce.edu.ec)
